@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pokémon App</title>
+<link rel="icon" type="image/png" href="assets/pokemon-logo.png">
+<link rel="stylesheet" href="style.css">
+
+<!-- LOGO -->
+<div class="header">
+<img src="assets/pokemon-logo.png" alt="Pokemon Logo" class="logo" width="100px">
+</div>
+</head>
+
+<!-- Pokemon Modal -->
+<div id="pokemonModal" class="modal">
+<div class="modal-content">
+<span class="close">&times;</span>
+<div id="modalDetails"></div>
+</div>
+</div>
+
+<!-- BODY -->
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <h1 id="header-title">
+    <a href="https://www.pokemon.com/us/pokedex">Pokémon Explorer</a>
+    
+  </h1>
+    <nav class="navbar">
+     
+       <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Pokedex</a>
+        <a href="">Contact</a>
+    </nav>
+</header>
+
+<!-- MAIN CONTENT -->
+<div class="controls-wrapper">
+<div class="controls">
+<input type="text" id="searchInput" placeholder="Search Pokémon...">
+
+<select id="typeFilter">
+<option value="all">All Types</option>
+<option value="normal">Normal</option>
+<option value="fire">Fire</option>
+<option value="water">Water</option>
+<option value="grass">Grass</option>
+<option value="electric">Electric</option>
+<option value="ice">Ice</option>
+<option value="fighting">Fighting</option>
+<option value="poison">Poison</option>
+<option value="ground">Ground</option>
+<option value="flying">Flying</option>
+<option value="psychic">Psychic</option>
+<option value="bug">Bug</option>
+<option value="rock">Rock</option>
+<option value="ghost">Ghost</option>
+<option value="dragon">Dragon</option>
+<option value="dark">Dark</option>
+<option value="steel">Steel</option>
+<option value="fairy">Fairy</option>
+</select>
+</div>
+</div>
+<div id="pokemonContainer"></div>
+
+<div class="pagination">
+
+<button id="prevBtn"><<</button>
+
+<span id="pageNumber">1</span>
+
+<button id="nextBtn">>></button>
+
+</div>
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Brand -->
+    <div class="footer-section">
+      <h2>Pokémon Explorer</h2>
+      <p>Explore, search and discover all Pokémon easily.</p>
+    </div>
+
+      <!-- Contact -->
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>Email: <a href="mailto:info@pokemon.com">info@pokemon.com</a></p>
+    </div>
+
+    <!-- Resources -->
+    <div class="footer-section">
+      <h3>Resources</h3>
+      <a href="https://www.pokemon.com/us/pokedex" target="_blank">Official Pokédex</a>
+      <a href="#">API Docs</a>
+      <a href="#">Help</a>
+    </div>
+
+   </div>
+ <!-- Subscribe -->
+    <div class="footer-section">
+      <h3>Subscribe</h3>
+      <input type="email" placeholder="Enter email">
+      <button>Subscribe</button>
+    </div>
+  </div>
+
+  <!-- bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 Pokémon Explorer| All Rights Reserved</p>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+<script src="js/api.js"></script>
+<script src="js/search.js"></script>
+<script src="js/filter.js"></script>
+<script src="js/pagination.js"></script>
+
+</body>
+</html>
